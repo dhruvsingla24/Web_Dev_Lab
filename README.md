@@ -55,7 +55,7 @@ This repository contains my laboratory practical work (P1-P13) for **Web Develop
 4. Open its `index.html` file using Live Server.
 5. For CSS-only practicals, link the stylesheet to an HTML file to test the styles.
 
-The HTML and CSS practicals can be opened in a browser. Git command practicals contain the commands and steps to practise in a local repository.
+The HTML and CSS practicals can be opened in a browser. Git command practicals contain the commands and steps to practise in a local repository..
 
 ---
 
